@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Filter</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <h1>Product Filter</h1>
+      <p>Browse products and filter by category or search.</p>
+      <div class="controls">
+        <label class="search-group">
+          <span>Search</span>
+          <input id="searchInput" type="text" placeholder="Search products..." />
+        </label>
+        <label class="select-group">
+          <span>Category</span>
+          <select id="categoryFilter">
+            <option value="all">All Categories</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section id="productList" class="product-list" aria-live="polite">
+      <!-- Products are injected here -->
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+    
